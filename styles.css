@@ -149,10 +149,8 @@ a:hover { text-decoration-thickness: 2px; }
 /* About */
 .about { display: grid; gap: 2.5rem; padding: clamp(4rem, 9vw, 8rem) var(--edge); background: var(--linen); }
 .portrait { width: 100%; max-width: 26rem; aspect-ratio: 4 / 5; object-fit: cover; }
-div.portrait { display: grid; place-content: center; justify-items: center; gap: .5rem; padding: 1.5rem; background: var(--cotton); text-align: center; }
-div.portrait img { width: 14rem; }
-div.portrait p { font-size: .9375rem; color: var(--ink-soft); }
 .about-copy p { max-width: 36rem; margin-top: 1.25rem; font-size: 1.0625rem; }
+.about-copy .signed { margin-top: 1.5rem; font-weight: 600; }
 
 /* Consign */
 .consign {
