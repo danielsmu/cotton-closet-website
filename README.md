@@ -6,6 +6,8 @@ A static, one-page site for Cotton Closet, a women's consignment shop in Allen, 
 - `styles.css`: colors, type and layout (colors are at the top)
 - `script.js`: the "open now" line and the highlighted day
 
+The live site is https://cottonclosetallen.com, hosted on GitHub Pages. Pushing to `main` publishes within a minute or two. The `CNAME` file ties the site to the domain, so leave it in place.
+
 ## Changing the hours
 
 Update all three so they agree:
